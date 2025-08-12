@@ -1,0 +1,25 @@
+{
+  "name": "http-server",
+  "version": "1.0.0",
+  "description": "A Custom HTTP server written from scratch",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "github.com/solecore0/http-server"
+  },
+  "keywords": [
+    "server",
+    "https",
+    "http",
+    "custom",
+    "scratch"
+  ],
+  "author": "solecore0",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.2.1"
+  }
+}
